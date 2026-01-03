@@ -21,7 +21,6 @@ dependencyResolutionManagement {
         maven {
             url = uri("https://maven.webrtc.org")
         }
-        jcenter()
     }
 }
 
